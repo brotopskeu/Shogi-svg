@@ -45,17 +45,19 @@ Custom vector (`.svg`) piece sets for **Shogi** and **Shogi variants** (includin
 
 ## board preview
 
-| | | | | | | | | |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| <img src="1KY.svg" width="48"> | <img src="1KE.svg" width="48"> | <img src="1GIN.svg" width="48"> | <img src="1KIN.svg" width="48"> | <img src="1OU.svg" width="48"> | <img src="1KIN.svg" width="48"> | <img src="1GIN.svg" width="48"> | <img src="1KE.svg" width="48"> | <img src="1KY.svg" width="48"> |
-| — | <img src="1HI.svg" width="48"> | — | — | — | — | — | <img src="1KA.svg" width="48"> | — |
-| <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> |
-| — | — | — | — | — | — | — | — | — |
-| — | — | — | — | — | — | — | — | — |
-| — | — | — | — | — | — | — | — | — |
-| <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> |
-| — | <img src="0KA.svg" width="48"> | — | — | — | — | — | <img src="0HI.svg" width="48"> | — |
-| <img src="0KY.svg" width="48"> | <img src="0KE.svg" width="48"> | <img src="0GIN.svg" width="48"> | <img src="0KIN.svg" width="48"> | <img src="0GY.svg" width="48"> | <img src="0KIN.svg" width="48"> | <img src="0GIN.svg" width="48"> | <img src="0KE.svg" width="48"> | <img src="0KY.svg" width="48"> |
+## board preview
+
+| 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| <img src="1KY.svg" width="48"> | <img src="1KE.svg" width="48"> | <img src="1GIN.svg" width="48"> | <img src="1KIN.svg" width="48"> | <img src="1OU.svg" width="48"> | <img src="1KIN.svg" width="48"> | <img src="1GIN.svg" width="48"> | <img src="1KE.svg" width="48"> | <img src="1KY.svg" width="48"> | **a** |
+| — | <img src="1HI.svg" width="48"> | — | — | — | — | — | <img src="1KA.svg" width="48"> | — | **b** |
+| <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | <img src="1FU.svg" width="48"> | **c** |
+| — | — | — | — | — | — | — | — | — | **d** |
+| — | — | — | — | — | — | — | — | — | **e** |
+| — | — | — | — | — | — | — | — | — | **f** |
+| <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | <img src="0FU.svg" width="48"> | **g** |
+| — | <img src="0KA.svg" width="48"> | — | — | — | — | — | <img src="0HI.svg" width="48"> | — | **h** |
+| <img src="0KY.svg" width="48"> | <img src="0KE.svg" width="48"> | <img src="0GIN.svg" width="48"> | <img src="0KIN.svg" width="48"> | <img src="0GY.svg" width="48"> | <img src="0KIN.svg" width="48"> | <img src="0GIN.svg" width="48"> | <img src="0KE.svg" width="48"> | <img src="0KY.svg" width="48"> | **i** |
 
 ---
 
