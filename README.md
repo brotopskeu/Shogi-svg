@@ -24,10 +24,10 @@ Custom vector (`.svg`) piece sets for **Shogi** and **Shogi variants** (includin
 
 | Piece | Sente (`0`) | Gote (`1`) | Promoted (`0`) | Promoted (`1`) |
 | :--- | :---: | :---: | :---: | :---: |
-| **King (`GY` / `OU`)** | <img src="0GY.svg" width="48"> | <img src="1OU.svg" width="48"> | — | — |
+| **King (`GY` / `OU`)** | <img src="0GY.svg" width="48"> | <img src="1OU.svg" width="48"> | <img src="blank.svg" width="48"> | <img src="blank.svg" width="48"> |
 | **Rook (`HI` / `RY`)** | <img src="0HI.svg" width="48"> | <img src="1HI.svg" width="48"> | <img src="0RY.svg" width="48"> | <img src="1RY.svg" width="48"> |
 | **Bishop (`KA` / `UM`)** | <img src="0KA.svg" width="48"> | <img src="1KA.svg" width="48"> | <img src="0UM.svg" width="48"> | <img src="1UM.svg" width="48"> |
-| **Gold (`KIN`)** | <img src="0KIN.svg" width="48"> | <img src="1KIN.svg" width="48"> | — | — |
+| **Gold (`KIN`)** | <img src="0KIN.svg" width="48"> | <img src="1KIN.svg" width="48"> | <img src="blank.svg" width="48"> | <img src="blank.svg" width="48"> |
 | **Silver (`GIN` / `NG`)** | <img src="0GIN.svg" width="48"> | <img src="1GIN.svg" width="48"> | <img src="0NG.svg" width="48"> | <img src="1NG.svg" width="48"> |
 | **Knight (`KE` / `NK`)** | <img src="0KE.svg" width="48"> | <img src="1KE.svg" width="48"> | <img src="0NK.svg" width="48"> | <img src="1NK.svg" width="48"> |
 | **Lance (`KY` / `NY`)** | <img src="0KY.svg" width="48"> | <img src="1KY.svg" width="48"> | <img src="0NY.svg" width="48"> | <img src="1NY.svg" width="48"> |
