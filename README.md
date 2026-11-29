@@ -44,6 +44,7 @@ Custom vector (`.svg`) piece sets for **Shogi** and **Shogi variants** (includin
 ---
 
 ## board preview
+
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: | :---: | :---: |
 | <img src="1KY.svg" width="48"> | <img src="1KE.svg" width="48"> | <img src="1GIN.svg" width="48"> | <img src="1KIN.svg" width="48"> | <img src="1OU.svg" width="48"> | <img src="1KIN.svg" width="48"> | <img src="1GIN.svg" width="48"> | <img src="1KE.svg" width="48"> | <img src="1KY.svg" width="48"> |
 | | <img src="1HI.svg" width="48"> | | | | | | <img src="1KA.svg" width="48"> | |
